@@ -5203,6 +5203,6 @@ function updateStatusBar(previewTable)
             'Total: %d   %s 100%%: %d   ~ Partial: %d   %s No Report: %d   %s No Harness: %d   %s No Suite: %d', ...
             total, TICK, n100, nPartial, CROSS, nNoRep, CROSS, nNoHarn, CROSS, nNoSuite);
     catch
-        % silent — never crash a run for a status bar update
+        % silent — never crash a run for a status bar updates.
     end
 end
